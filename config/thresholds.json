@@ -1,0 +1,8 @@
+{
+  "_note": "Educational example thresholds for software-only ECU simulation. Not OEM specifications.",
+  "min_rpm": 500.0,
+  "max_rpm": 6500.0,
+  "max_coolant_temp_c": 105.0,
+  "min_oil_pressure_kpa": 150.0,
+  "message_timeout_s": 0.5
+}

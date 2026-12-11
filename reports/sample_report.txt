@@ -1,0 +1,33 @@
+======================================================================
+ECU DIAGNOSTICS & VIRTUAL CAN SIMULATION REPORT
+Note: Software-only simulation. Educational thresholds; SIM- codes only.
+======================================================================
+
+[1] PASS/FAIL SUMMARY
+  Scenario        : overheat
+  Overall Status  : FAIL
+  Frames Sent     : 5
+  Frames Received : 5
+  Invalid Frames  : 0
+  Unique SIM Codes: SIM-101
+
+[2] SAMPLE SIMULATION OUTPUT (DECODED CAN TELEMETRY)
+  Frame #1: RPM=1800.0, CoolantTemp=95.0 degC, OilPressure=320.0 kPa, Counter=0
+  Frame #2: RPM=2100.0, CoolantTemp=102.0 degC, OilPressure=315.0 kPa, Counter=1
+  Frame #3: RPM=2300.0, CoolantTemp=108.0 degC, OilPressure=305.0 kPa, Counter=2
+  Frame #4: RPM=2400.0, CoolantTemp=114.0 degC, OilPressure=300.0 kPa, Counter=3
+  Frame #5: RPM=2200.0, CoolantTemp=119.0 degC, OilPressure=295.0 kPa, Counter=4
+
+[3] ERROR REPORT (DETECTED FAULTS)
+  SIM-101 [CRITICAL] x3 -> Coolant temperature 108.0 degC exceeds limit 105.0 degC
+
+[4] DIAGNOSTIC FAULT LOG
+  2026-12-11 15:58:57 [INFO] RX 0x100 | RPM=1800.0 | Temp=95.0 degC | Oil=320.0 kPa
+  2026-12-11 15:58:57 [INFO] RX 0x100 | RPM=2100.0 | Temp=102.0 degC | Oil=315.0 kPa
+  2026-12-11 15:58:57 [INFO] RX 0x100 | RPM=2300.0 | Temp=108.0 degC | Oil=305.0 kPa
+  2026-12-11 15:58:57 [CRITICAL] SIM-101 (CRITICAL): Coolant temperature 108.0 degC exceeds limit 105.0 degC
+  2026-12-11 15:58:58 [INFO] RX 0x100 | RPM=2400.0 | Temp=114.0 degC | Oil=300.0 kPa
+  2026-12-11 15:58:58 [CRITICAL] SIM-101 (CRITICAL): Coolant temperature 114.0 degC exceeds limit 105.0 degC
+  2026-12-11 15:58:58 [INFO] RX 0x100 | RPM=2200.0 | Temp=119.0 degC | Oil=295.0 kPa
+  2026-12-11 15:58:58 [CRITICAL] SIM-101 (CRITICAL): Coolant temperature 119.0 degC exceeds limit 105.0 degC
+======================================================================
